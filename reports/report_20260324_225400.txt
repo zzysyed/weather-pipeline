@@ -1,0 +1,34 @@
+
+=============================================
+       🌤️  WEATHER DATA PIPELINE REPORT
+=============================================
+📅 Generated: 2026-03-24 22:54:00
+📊 Total Records: 7
+🏙️  Cities Tracked: 7
+
+📍 CURRENT WEATHER SNAPSHOT:
+---------------------------------------------
+  Bangalore    25.6°C  💧60%  💨9.83 m/s  scattered clouds
+  Chennai      27.77°C  💧76%  💨4.12 m/s  few clouds
+  Delhi        23.05°C  💧60%  💨2.57 m/s  haze
+  Hyderabad    24.23°C  💧94%  💨2.06 m/s  mist
+  Kolkata      25.97°C  💧89%  💨6.69 m/s  haze
+  Mumbai       29.99°C  💧48%  💨3.09 m/s  smoke
+  Pune         27.86°C  💧31%  💨2.15 m/s  broken clouds
+
+📊 TODAY'S SUMMARY (Avg / Max / Min Temp):
+---------------------------------------------
+  Mumbai       Avg: 29.99°C  Max: 29.99°C  Min: 29.99°C  Humidity: 48.0%
+  Pune         Avg: 27.86°C  Max: 27.86°C  Min: 27.86°C  Humidity: 31.0%
+  Chennai      Avg: 27.77°C  Max: 27.77°C  Min: 27.77°C  Humidity: 76.0%
+  Kolkata      Avg: 25.97°C  Max: 25.97°C  Min: 25.97°C  Humidity: 89.0%
+  Bangalore    Avg: 25.6°C  Max: 25.6°C  Min: 25.6°C  Humidity: 60.0%
+  Hyderabad    Avg: 24.23°C  Max: 24.23°C  Min: 24.23°C  Humidity: 94.0%
+  Delhi        Avg: 23.05°C  Max: 23.05°C  Min: 23.05°C  Humidity: 60.0%
+
+🚨 RECENT ALERTS:
+---------------------------------------------
+  [HIGH_HUMIDITY] Kolkata: Humidity 89% exceeds limit of 85%
+  [HIGH_HUMIDITY] Hyderabad: Humidity 94% exceeds limit of 85%
+=============================================
+

@@ -148,7 +148,7 @@ def save_report_to_file():
     with redirect_stdout(buffer):
         print_report()
 
-    with open(filename, "w") as f:
+    with open(filename, "w", encoding="utf-8") as f:
         f.write(buffer.getvalue())
 
     print(f"📁 Report saved to: {filename}")
