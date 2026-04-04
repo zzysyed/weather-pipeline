@@ -194,5 +194,5 @@ OpenWeatherMap API
 
 ## 👤 Author
 
-Your Name  
+Syeda Uzma Fathima 
 [GitHub](https://github.com/zzysyed)
