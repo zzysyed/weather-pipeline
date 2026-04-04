@@ -4,7 +4,7 @@
 import os
 
 # --- API Settings ---
-API_KEY = os.environ.get("OPENWEATHER_API_KEY", "")
+API_KEY = os.environ.get("OPENWEATHER_API_KEY")
 BASE_URL = "http://api.openweathermap.org/data/2.5/weather"
 
 # --- Cities to Track ---
